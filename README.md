@@ -57,7 +57,7 @@ Protects players from damage after spawning. Supports survival and arena spawns.
   <Translation Id="SpawnProtectionDisabledOnEquipThrowable" Value="Spawn protection disabled because you equipped a throwable." />
   <Translation Id="SpawnProtectionDisabledOnAttack" Value="Spawn protection disabled because you attacked." />
   <Translation Id="SpawnProtectionDisabledWithCommand" Value="Spawn protection disabled by command." />
-  <Translation Id="PlayerHasProtection" Value="You can't hurt [[b]]{0}[[/b]] because they have spawn protection." />
+  <Translation Id="PlayerHasProtection" Value="[[b]]{0}[[/b]] has spawn protection for {1} more second(s)." />
   <Translation Id="SpawnProtectionCommandFormat" Value="You must specify player name." />
   <Translation Id="PlayerNotFound" Value="Player not found." />
   <Translation Id="SpawnProtectionCommandDisabled" Value="Spawn protection disabled for [[b]]{0}[[/b]]." />
